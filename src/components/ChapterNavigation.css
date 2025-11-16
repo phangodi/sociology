@@ -1,0 +1,43 @@
+.chapter-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #f1f5f9;
+  border-radius: 8px;
+  gap: 1rem;
+}
+
+.nav-button {
+  color: var(--primary-blue);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: all 0.3s;
+  background: white;
+}
+
+.nav-button:hover {
+  background: var(--primary-blue);
+  color: white;
+  transform: translateX(0) scale(1.05);
+}
+
+.nav-button:first-child:hover {
+  transform: translateX(-3px) scale(1.05);
+}
+
+.nav-button:last-child:hover {
+  transform: translateX(3px) scale(1.05);
+}
+
+@media (max-width: 480px) {
+  .chapter-navigation {
+    flex-direction: column;
+  }
+  
+  .nav-button {
+    text-align: center;
+  }
+}
